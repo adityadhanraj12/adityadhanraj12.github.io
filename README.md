@@ -30,6 +30,3 @@ A fashion e-commerce platform built with Laravel 12. Implemented cart persistenc
 ### 2. [CodeArena](https://github.com/adityadhanraj12/CodeArena)
 A computer science quiz platform built with Laravel 12. Features sequential session-based MCQ testing across 16 categories, dynamic scorecards, and headless Puppeteer PDF certificate downloads.
 
----
-
-Feel free to explore my code and reach out if you'd like to collaborate!
