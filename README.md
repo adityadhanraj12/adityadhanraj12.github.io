@@ -17,7 +17,7 @@ I am a passionate **Software Engineer** specializing in backend development, dat
 
 ## Technical Skills
 - **Languages**: Java, PHP, JavaScript, HTML5, CSS3, SQL
-- **Frameworks & Databases**: Laravel 12, MySQL
+- **Frameworks & Databases**: Laravel 12, Bootstrap, MySQL
 - **Tools**: Git, GitHub, VS Code, Docker, Eclipse
 - **Core Concepts**: Data Structures, Algorithms, OOPs, DBMS, REST APIs
 
