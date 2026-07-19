@@ -103,20 +103,20 @@ document.addEventListener('DOMContentLoaded', () => {
                 '<strong>Indian Postal Zone Verification</strong>: Validates 6-digit Indian PIN codes based on selected states (e.g. verifying Bihar & Jharkhand pincodes begin with 8, Delhi/Punjab with 1, etc.).',
                 '<strong>Cascading Profile Deletion</strong>: Safely deletes user credentials, profiles, addresses, carts, and order details upon request via a confirmation modal.'
             ],
-            demo: 'https://clotheshub-cl0e.onrender.com'
+            demo: 'https://clotheshub-85tt.onrender.com'
         },
         codearena: {
             title: 'CodeArena - CS & IT Quiz Platform',
             tag: 'Interactive MCQ Engine',
             desc: 'A full-featured educational examination platform built using Laravel 12, TailwindCSS v4, and SQLite/MySQL. It enables users to browse quiz categories, test their technical knowledge, and automatically download custom PDF certificates.',
-            tech: ['Laravel 12', 'PHP 8.2', 'MySQL', 'TailwindCSS v4', 'Spatie Browsershot', 'Puppeteer'],
+            tech: ['Laravel 12', 'PHP 8.2', 'MySQL', 'TailwindCSS v4', 'Bootstrap'],
             highlights: [
                 '<strong>1,300+ CS Questions</strong>: Organized dynamically into 16 core computer science and engineering categories.',
                 '<strong>Sequential MCQ Engine</strong>: Manages quiz attempts via a custom session-based router, preventing duplicate answers and logging scores instantly.',
                 '<strong>Email Verifications & Recovery</strong>: Custom encryption algorithms generate encrypted verification links sent to user mailboxes via Laravel Mail.',
-                '<strong>On-the-fly PDF Certificates</strong>: Uses Spatie Browsershot and headless Puppeteer Chrome instances to render and download customized completion certificates.'
+                '<strong>On-the-fly PDF Certificates</strong>: Dynamically generates and streams customized completion certificates upon successful quiz completion.'
             ],
-            demo: 'https://codearena-oo1b.onrender.com'
+            demo: 'https://codearena-wmng.onrender.com/'
         }
     };
 
@@ -151,7 +151,7 @@ document.addEventListener('DOMContentLoaded', () => {
                             ${techTags}
                         </div>
                         
-                        <div style="margin-top: 30px; display: flex; gap: 15px;">
+                        <div class="modal-actions">
                             <a href="${project.demo}" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Visit Live Site</a>
                             <button class="btn btn-secondary" onclick="document.getElementById('projectModal').classList.remove('active')">Close</button>
                         </div>

@@ -28,5 +28,5 @@ I am a passionate **Software Engineer** specializing in backend development, dat
 A fashion e-commerce platform built with Laravel 12. Implemented cart persistence, checkout, state-based Indian pincode validator, and cascading profile deletions.
 
 ### 2. [CodeArena](https://github.com/adityadhanraj12/CodeArena)
-A computer science quiz platform built with Laravel 12. Features sequential session-based MCQ testing across 16 categories, dynamic scorecards, and headless Puppeteer PDF certificate downloads.
+A computer science quiz platform built with Laravel 12. Features sequential session-based MCQ testing across 16 categories, dynamic scorecards, and PDF certificate downloads.
 
