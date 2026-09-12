@@ -35,7 +35,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // 3. Typewriter Animation Effect
     const typedTextSpan = document.querySelector('.typed-text');
-    const roles = ['Software Engineer', 'Full-Stack Developer', 'Laravel & PHP Specialist', 'Problem Solver'];
+    const roles = ['Software Engineer', 'Full-Stack Developer', 'MERN & Laravel Specialist', 'Problem Solver'];
     const typingDelay = 100;
     const erasingDelay = 50;
     const newWordDelay = 2000;
@@ -92,6 +92,21 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // 5. Interactive Project Modals Content
     const projectDetailsMap = {
+        talksy: {
+            title: 'Talksy - Real-Time Chat Platform',
+            tag: 'MERN Stack & WebSocket Protocol',
+            desc: 'An enterprise-grade, real-time messaging application built on the MERN stack with Socket.io. Engineered to deliver sub-50ms communication with modern glassmorphic aesthetics, resolving raw image payload bloat, mobile viewport displacement, and cross-site authentication drops in privacy browsers.',
+            tech: ['React 18', 'Node.js', 'Express.js', 'MongoDB Atlas', 'Socket.io', 'JWT (HTTP-Only)', 'Vite', 'Web Audio API'],
+            highlights: [
+                '<strong>Sub-50ms WebSocket Messaging</strong>: Direct unicast event delivery using Socket.io socket IDs mapped to authenticated user IDs in memory, with live online/offline presence tracking.',
+                '<strong>HTML5 Canvas Image Compression</strong>: Zero-dependency in-browser downsampler scaling photos to 800px bounds at 75% quality, slashing payload sizes by ~98% (<100KB) with zero server latency.',
+                '<strong>Real-Time Contact Ranking</strong>: Server-side MongoDB aggregation pipeline coupled with reactive client sorting that instantly bubbles active chat partners to the top.',
+                '<strong>Synthesized Audio Chimes</strong>: Programmatically generates non-intrusive 587.33Hz (D5) chime notifications in real time via browser Web Audio API without downloading external audio files.',
+                '<strong>Enterprise Security & Invariants</strong>: HTTP-only cookie JWT auth, bcrypt password hashing (10 rounds), user blocking/unblocking, and atomic cascading deletion preventing orphaned records.'
+            ],
+            demo: 'https://talksy-neon-theta.vercel.app/login',
+            github: 'https://github.com/adityadhanraj12/Talksy'
+        },
         clotheshub: {
             title: 'ClothesHub - Fashion E-Commerce Platform',
             tag: 'E-Commerce & Checkout Engine',
@@ -103,7 +118,8 @@ document.addEventListener('DOMContentLoaded', () => {
                 '<strong>Indian Postal Zone Verification</strong>: Validates 6-digit Indian PIN codes based on selected states (e.g. verifying Bihar & Jharkhand pincodes begin with 8, Delhi/Punjab with 1, etc.).',
                 '<strong>Cascading Profile Deletion</strong>: Safely deletes user credentials, profiles, addresses, carts, and order details upon request via a confirmation modal.'
             ],
-            demo: 'https://clotheshub-85tt.onrender.com'
+            demo: 'https://clotheshub-cl0e.onrender.com/',
+            github: 'https://github.com/adityadhanraj12/Clotheshub'
         },
         codearena: {
             title: 'CodeArena - CS & IT Quiz Platform',
@@ -114,9 +130,10 @@ document.addEventListener('DOMContentLoaded', () => {
                 '<strong>1,300+ CS Questions</strong>: Organized dynamically into 16 core computer science and engineering categories.',
                 '<strong>Sequential MCQ Engine</strong>: Manages quiz attempts via a custom session-based router, preventing duplicate answers and logging scores instantly.',
                 '<strong>Email Verifications & Recovery</strong>: Custom encryption algorithms generate encrypted verification links sent to user mailboxes via Laravel Mail.',
-                '<strong>On-the-fly PDF Certificates</strong>: Dynamically generates and streams customized completion certificates upon successful quiz completion.'
+                '<strong>On-the-fly PDF Certificates</strong>: Dynamically generates and streams customized completion certificates upon successful quiz completion using Spatie Browsershot.'
             ],
-            demo: 'https://codearena-wmng.onrender.com/'
+            demo: 'https://codearena-oo1b.onrender.com/',
+            github: 'https://github.com/adityadhanraj12/CodeArena'
         }
     };
 
@@ -153,6 +170,7 @@ document.addEventListener('DOMContentLoaded', () => {
                         
                         <div class="modal-actions">
                             <a href="${project.demo}" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Visit Live Site</a>
+                            ${project.github ? `<a href="${project.github}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">GitHub Repo</a>` : ''}
                             <button class="btn btn-secondary" onclick="document.getElementById('projectModal').classList.remove('active')">Close</button>
                         </div>
                     `;

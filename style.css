@@ -421,7 +421,13 @@ img {
 .code-content {
     padding: 24px;
     margin: 0;
-    overflow-x: auto;
+    overflow-x: hidden;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+.code-content::-webkit-scrollbar {
+    display: none;
 }
 
 .code-content code {
@@ -637,8 +643,8 @@ img {
 /* 9. Projects Grid */
 .projects-grid {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 30px;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
 }
 
 .project-card {
@@ -805,6 +811,7 @@ img {
     display: flex;
     gap: 15px;
     margin-top: 30px;
+    flex-wrap: wrap;
 }
 
 /* 11. Skills Section */
